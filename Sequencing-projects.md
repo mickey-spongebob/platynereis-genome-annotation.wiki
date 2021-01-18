@@ -1,1 +1,0 @@
-Elaborating the sequencing efforts of the _Platynereis_ community!
